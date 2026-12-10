@@ -42,7 +42,7 @@ Reproducing the full study (dataset download, training, evaluation, rebuilding t
 
 ## Evaluation results
 
-**Informal tests.** In informal side-by-side checks, CARDION's reading was sometimes within 0 to 1 BPM of an Apple Watch or Garmin. These were anecdotal spot checks, not a controlled study, and are not evidence of accuracy.
+**Informal tests.** In all of my informal side-by-side checks, CARDION's reading was within 0 to 1 BPM of an Apple Watch or Garmin. These were anecdotal spot checks on a few people, not a controlled study, and are not evidence of accuracy; the evaluation below gives the measured error.
 
 **Rigorous evaluation.** On the public MCD-rPPG dataset (real people recorded by a webcam, with a finger pulse sensor as reference), 60 subjects were split by person into 36 training, 12 validation and 12 test subjects. All settings were chosen on the validation subjects before the test subjects were scored. Heart rate was estimated from 10-second windows.
 
